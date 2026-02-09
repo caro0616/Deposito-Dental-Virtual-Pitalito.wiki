@@ -1,3 +1,6 @@
+# DEFINICION DEL PRODUCTO
+
+
 ## SECCION 1. GENERALIDADES DEL PROYECTO
 
 
@@ -123,4 +126,7 @@ Las plataformas analizadas ofrecen funcionalidades básicas de catálogo y venta
 - Integración de inteligencia artificial  
 - Orientación a compradores técnicos  
 - Optimización de tiempos de compra  
+
+
+## SECCION 3. USER STORY MAPPING Y BACKLOG DEL PRODUCTO
 

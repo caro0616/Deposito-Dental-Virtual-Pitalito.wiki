@@ -34,12 +34,9 @@ La documentación del proyecto está organizada en las siguientes paginas:
 
 ---
 
- **Backlog del proyecto:**  
-https://github.com/users/caro0616/projects/4  
+[Backlog del proyecto](https://github.com/users/caro0616/projects/4)
 
- **Sprint 1 – MVP Compra Básica:**  
-https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Sprint%201%20–%20MVP%20Compra%20Básica%22
-
+[Sprint 1 – MVP Compra Básica](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Sprint%201%20–%20MVP%20Compra%20Básica%22)
 ---
 
 ##  Estado del proyecto

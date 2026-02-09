@@ -1,3 +1,7 @@
+## SECCION 1. GENERALIDADES DEL PROYECTO
+
+
+
 ## SECCIÓN 2. DETERMINACIÓN DE NECESIDADES
 
 ### 2.1 Elicitación de Requerimientos

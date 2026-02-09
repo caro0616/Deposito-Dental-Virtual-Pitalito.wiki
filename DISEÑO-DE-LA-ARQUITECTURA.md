@@ -32,7 +32,8 @@
   - [5.1 Diagrama (containers + externos)](#51-diagrama-containers--externos)
   - [5.2 Flujo principal de compra (secuencia)](#52-flujo-principal-de-compra-secuencia)
   - [5.3 Flujo chatbot RAG (Fase 2+)](#53-flujo-chatbot-rag-fase-2)
-- [6. Conclusion](#6-conclusion)
+- [6. Conclusión](#6-conclusión)
+
 
 ---
 

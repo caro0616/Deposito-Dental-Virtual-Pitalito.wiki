@@ -3,7 +3,11 @@
 
 ## SECCION 1. GENERALIDADES DEL PROYECTO
 
-
+### 1.1 Descripción del problema y su solución software
+### 1.2 Personas y roles del proyecto
+### 1.3 Público objetivo y contexto
+### 1.4 Descripción del proceso de interacción
+### 1.5 Glosario de términos
 
 ## SECCIÓN 2. DETERMINACIÓN DE NECESIDADES
 
@@ -129,4 +133,17 @@ Las plataformas analizadas ofrecen funcionalidades básicas de catálogo y venta
 
 
 ## SECCION 3. USER STORY MAPPING Y BACKLOG DEL PRODUCTO
+
+### 3.1 Story Mapping
+
+### 3.2 Backlog
+[Link Backlog](https://github.com/users/caro0616/projects/4)
+
+### 3.3 Sprint 1 Planning
+[Link Sprint 1](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Sprint%201%20–%20MVP%20Compra%20Básica%22)
+
+# DISEÑO DE LA ARQUITECTURA 
+
+
+# DISEÑO DE INTERFACES 
 

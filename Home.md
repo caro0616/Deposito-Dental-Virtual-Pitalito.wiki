@@ -28,7 +28,7 @@ Para la determinación de los requisitos funcionales del sistema se utilizaron l
 - **Técnica:** Entrevista semiestructurada  
 - **Duración:** 30 minutos  
 - **Modalidad:** Llamada virtual  
-- **Fecha:** _(colocar fecha real)_  
+- **Fecha:** Jueves 5 de enero 2026
 
 **Participantes:**
 - Representante del Depósito Dental Virtual Pitalito  
@@ -142,7 +142,7 @@ Las plataformas analizadas ofrecen funcionalidades básicas de catálogo y venta
 ### 3.3 Sprint 1 Planning
 [Link Sprint 1](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Sprint%201%20–%20MVP%20Compra%20Básica%22)
 
-# DISEÑO DE LA ARQUITECTURA 
+
 
 
 # DISEÑO DE INTERFACES 

@@ -271,5 +271,5 @@ Este diagrama muestra los contenedores principales, sus relaciones y sistemas ex
 ### 5.3 Flujo chatbot RAG (Fase 2+)
 <img width="783" height="341" alt="image" src="https://github.com/user-attachments/assets/cb81b19e-e095-4bd2-9672-8b7f90de1417" />
 
-
+## 6. Conclusión
 Esta arquitectura prioriza **velocidad de entrega y simplicidad operativa** para el MVP, sin perder la capacidad de **escalar horizontalmente** y desacoplar componentes (pagos, envíos, chatbot) cuando el crecimiento lo requiera. El siguiente paso es usar este diseño como guía para implementar la estructura del repositorio (módulos/capas) y comenzar el Sprint 1 con las historias de catálogo y compra.

@@ -1,5 +1,5 @@
 
-## SECCION 1. GENERALIDADES DEL PROYECTO
+# SECCION 1. GENERALIDADES DEL PROYECTO
 
 ### 1.1 Descripción del problema y su solución software
 ### 1.2 Personas y roles del proyecto
@@ -7,7 +7,7 @@
 ### 1.4 Descripción del proceso de interacción
 ### 1.5 Glosario de términos
 
-## SECCIÓN 2. DETERMINACIÓN DE NECESIDADES
+# SECCIÓN 2. DETERMINACIÓN DE NECESIDADES
 
 ### 2.1 Elicitación de Requerimientos
 
@@ -130,7 +130,7 @@ Las plataformas analizadas ofrecen funcionalidades básicas de catálogo y venta
 - Optimización de tiempos de compra  
 
 
-## SECCION 3. USER STORY MAPPING Y BACKLOG DEL PRODUCTO
+# SECCION 3. USER STORY MAPPING Y BACKLOG DEL PRODUCTO
 
 ### 3.1 Story Mapping
 

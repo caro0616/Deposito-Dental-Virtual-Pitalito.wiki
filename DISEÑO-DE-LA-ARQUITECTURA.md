@@ -32,9 +32,7 @@
   - [5.1 Diagrama (containers + externos)](#51-diagrama-containers--externos)
   - [5.2 Flujo principal de compra (secuencia)](#52-flujo-principal-de-compra-secuencia)
   - [5.3 Flujo chatbot RAG (Fase 2+)](#53-flujo-chatbot-rag-fase-2)
-- [6. Decisiones y trade-offs](#6-decisiones-y-trade-offs)
-- [7. Riesgos y mitigación](#7-riesgos-y-mitigación)
-- [8. Entregables Sprint 0 (checklist)](#8-entregables-sprint-0-checklist)
+- [6. Conclusion](#6-conclusion)
 
 ---
 

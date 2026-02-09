@@ -145,5 +145,3 @@ Las plataformas analizadas ofrecen funcionalidades básicas de catálogo y venta
 
 
 
-# DISEÑO DE INTERFACES 
-

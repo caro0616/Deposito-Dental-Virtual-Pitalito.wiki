@@ -28,15 +28,16 @@ Desarrollar una solución software que optimice el proceso de venta de insumos o
 
 La documentación del proyecto está organizada en las siguientes paginas:
 
-### [DEFINICION DEL PRODUCTO](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/wiki/DEFINICION-DEL-PRODUCTO)
-### [DISEÑO DE INTERFACES](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/wiki/DISEÑO-DE-INTERFACES)
-### [DISEÑO DE LA ARQUITECTURA](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/wiki/DISEÑO-DE-LA-ARQUITECTURA)
+### [Definicion de producto](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/wiki/DEFINICION-DEL-PRODUCTO)
+### [Diseño de interfaces](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/wiki/DISEÑO-DE-INTERFACES)
+### [Diseño de la arquitectura](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/wiki/DISEÑO-DE-LA-ARQUITECTURA)
 
 ---
 
 [Backlog del proyecto](https://github.com/users/caro0616/projects/4)
 
 [Sprint 1 – MVP Compra Básica](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Sprint%201%20–%20MVP%20Compra%20Básica%22)
+
 ---
 
 ##  Estado del proyecto

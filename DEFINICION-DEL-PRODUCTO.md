@@ -134,6 +134,9 @@ Las plataformas analizadas ofrecen funcionalidades básicas de catálogo y venta
 
 ### 3.1 Story Mapping
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/959d72ef-2fcb-4888-9569-9ac05b0e9fa8" />
+
+
 ### 3.2 Backlog
 [Link Backlog](https://github.com/users/caro0616/projects/4)
 

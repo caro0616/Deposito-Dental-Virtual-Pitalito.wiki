@@ -13,16 +13,6 @@ Desarrollar una solución software que optimice el proceso de venta de insumos o
 
 ---
 
-## Integrantes del equipo
-
-- **Leidy Carolina Obando Figueroa**  
-- **Diego Eduardo Chourio García**
-- **Tomas Posada Suarez**  
-- **Juan Pablo Padilla Carvajal**
-- **Juan Sebastian Rave Martinez**  
-
-
----
 
 ## Estructura de la Wiki
 

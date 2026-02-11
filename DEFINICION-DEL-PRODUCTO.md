@@ -1,11 +1,119 @@
 
 # SECCION 1. GENERALIDADES DEL PROYECTO
 
-### 1.1 Descripción del problema y su solución software
-### 1.2 Personas y roles del proyecto
-### 1.3 Público objetivo y contexto
-### 1.4 Descripción del proceso de interacción
-### 1.5 Glosario de términos
+## 1.1 Descripción del problema y su solución software
+
+El **Depósito Dental Virtual Pitalito** es un negocio dedicado a la comercialización de insumos odontológicos para clínicas, consultorios y profesionales de la salud oral.
+
+Actualmente, su operación se apoya principalmente en canales tradicionales como **WhatsApp**, **asesor comercial** y **gestión manual de pedidos**. Este modelo genera una alta dependencia de la atención humana para cotizar productos, confirmar disponibilidad, tomar pedidos y realizar seguimiento, lo que incrementa los tiempos de respuesta y limita la escalabilidad del negocio.
+
+Adicionalmente, los clientes no cuentan con un canal digital unificado que les permita consultar el catálogo completo, repetir compras frecuentes o conocer el estado de sus solicitudes. Esto dificulta la digitalización del inventario y de las ventas, afectando tanto la eficiencia operativa como la experiencia del cliente.
+
+Como solución a esta problemática, se propone el desarrollo de una **plataforma web B2B** orientada a la compra autoservicio de insumos odontológicos, enfocada en compras rápidas, repetitivas y técnicas.
+
+La plataforma permitirá centralizar el catálogo de productos, automatizar el proceso de compra y mejorar la gestión de pedidos e inventario, reduciendo significativamente la intervención manual y optimizando los procesos comerciales.
+
+La solución software contempla:
+
+- Catálogo público navegable y buscable  
+- Compra autoservicio mediante carrito y proceso de checkout  
+- Gestión de pedidos e inventario  
+- Arquitectura escalable para futuras funcionalidades como chatbot semántico y analítica avanzada  
+
+---
+
+## 1.2 Personas y roles del proyecto
+
+Dentro del proyecto se identifican los siguientes roles:
+
+### Cliente (odontólogo, clínica o consultorio)
+Usuario final de la plataforma. Consulta el catálogo, busca productos, realiza compras y gestiona sus pedidos.
+
+### Administrador del sistema
+Encargado de la gestión de productos, inventario, órdenes y control general de la plataforma.
+
+### Equipo de desarrollo
+Responsable del análisis, diseño, implementación y mantenimiento del sistema software.
+
+### Stakeholders del negocio
+Propietarios y responsables del **Depósito Dental Virtual Pitalito**, quienes definen los objetivos comerciales y estratégicos del sistema.
+
+### Equipo del proyecto
+
+- Leidy Carolina Obando Figueroa  
+- Diego Eduardo Chourio Garcia  
+- Juan Pablo Padilla Carvajal  
+- Tomás Posada Suarez  
+- Juan Sebastian Rave Martinez  
+
+---
+
+## 1.3 Público objetivo y contexto
+
+El público objetivo de la plataforma está conformado por:
+
+- Odontólogos  
+- Clínicas odontológicas  
+- Consultorios dentales  
+- Profesionales del sector salud oral  
+
+Se trata de un entorno **B2B**, donde los usuarios:
+
+- Conocen los productos y sus referencias técnicas  
+- Realizan compras frecuentes y repetitivas  
+- Priorizan la velocidad, claridad y funcionalidad sobre una experiencia visual compleja  
+
+El sistema no está orientado a un ecommerce retail tradicional, sino a un **modelo de autoservicio profesional**, enfocado en eficiencia operativa y reducción de tiempos en el proceso de compra.
+
+---
+
+## 1.4 Descripción del proceso de interacción
+
+El proceso de interacción entre el usuario y la plataforma se describe de la siguiente manera:
+
+1. El usuario accede a la plataforma web.  
+2. Consulta el catálogo público sin necesidad de autenticarse.  
+3. Navega por categorías o utiliza el buscador para encontrar productos específicos.  
+4. Visualiza la ficha técnica del producto, incluyendo imágenes, especificaciones e información INVIMA.  
+5. Se autentica mediante Google para realizar compras.  
+6. Agrega productos al carrito y modifica cantidades según su necesidad.  
+7. Finaliza el proceso de compra mediante el checkout.  
+8. Recibe confirmación del pedido y puede consultar su historial de órdenes.  
+
+### Por parte del administrador:
+
+1. Accede al sistema con credenciales autorizadas.  
+2. Gestiona productos, inventario y variantes.  
+3. Administra órdenes y sus estados.  
+4. Supervisa métricas básicas del sistema (en fases posteriores).  
+
+---
+
+## 1.5 Glosario de términos
+
+**B2B (Business to Business):**  
+Modelo de negocio donde las transacciones se realizan entre empresas.
+
+**MVP (Minimum Viable Product):**  
+Versión inicial del sistema que incluye solo las funcionalidades esenciales.
+
+**Catálogo:**  
+Conjunto de productos disponibles para consulta y compra en la plataforma.
+
+**Checkout:**  
+Proceso mediante el cual el usuario finaliza una compra.
+
+**CRUD:**  
+Operaciones básicas de creación, lectura, actualización y eliminación de datos.
+
+**OAuth:**  
+Protocolo de autenticación que permite el inicio de sesión mediante servicios externos como Google.
+
+**INVIMA:**  
+Entidad reguladora de medicamentos y dispositivos médicos en Colombia.
+
+**Autoservicio:**  
+Modelo en el que el usuario realiza todo el proceso de compra sin intervención humana directa.
 
 # SECCIÓN 2. DETERMINACIÓN DE NECESIDADES
 

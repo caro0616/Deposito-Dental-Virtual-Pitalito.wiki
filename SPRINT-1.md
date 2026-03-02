@@ -54,18 +54,18 @@ Existe una oportunidad clara en:
 - Mejorar trazabilidad y control  
 
 ## 2.2 Segmentación del Mercado
-### 1. Clínicas Odontológicas Privadas
+### Clínicas Odontológicas Privadas
 - Compras recurrentes
 - Volúmenes medios y altos
 - Necesidad de control de inventario
 - Buscan eficiencia y rapidez
 
-### 2. Consultorios Independientes
+### Consultorios Independientes
 - Compras frecuentes en menor volumen
 - Priorizan disponibilidad inmediata
 - Valoran atención personalizada
 
-### 3. Estudiantes de Odontología
+### Estudiantes de Odontología
 - Compras puntuales por semestre
 - Sensibles al precio
 - Prefieren procesos simples y rápidos
@@ -96,37 +96,37 @@ La solución es una **plataforma web B2B** con arquitectura escalable y modular.
 
 ### Módulos principales:
 
-### 1. Autenticación y Gestión de Usuarios
+### Autenticación y Gestión de Usuarios
 - Registro
 - Inicio de sesión
 - Perfil del cliente
 
-### 2. Catálogo Digital
+### Catálogo Digital
 - Visualización organizada de productos
 - Búsqueda avanzada
 - Filtros por categoría
 - Ficha técnica detallada
 
-### 3. Carrito de Compras
+### Carrito de Compras
 - Agregar y eliminar productos
 - Cálculo automático de totales
 
-### 4. Checkout
+### Checkout
 - Confirmación de pedido
 - Registro de compra
 - Generación de orden
 
-### 5. Historial de Pedidos
+### Historial de Pedidos
 - Consulta de compras anteriores
 - Seguimiento de estado
 
-### 6. Panel Administrativo
+### Panel Administrativo
 - Gestión de inventario
 - Control de productos
 - Dashboard de ventas
 - Análisis básico de desempeño comercial
 
-### 7. Asistente Virtual (Proyección futura)
+### Asistente Virtual (Proyección futura)
 - Soporte automatizado
 - Orientación en compras
 - Respuesta a preguntas frecuentes

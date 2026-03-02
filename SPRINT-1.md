@@ -135,23 +135,18 @@ Asistente Virtual (Proyección futura)
 La propuesta de valor se centra en cinco pilares fundamentales:
 
 Compra Rápida y Autónoma:
-
 El cliente puede realizar pedidos sin depender de atención manual.
 
 Transparencia y Disponibilidad:
-
 Visualización clara de precios, stock y características técnicas.
 
 Optimización del Tiempo:
-
 Reducción significativa en tiempos de cotización y confirmación.
 
 Control y Trazabilidad:
-
 Historial de pedidos y mejor gestión administrativa.
 
 Innovación con Enfoque Local:
-
 Mantiene cercanía regional, pero con herramientas digitales modernas.
 
 

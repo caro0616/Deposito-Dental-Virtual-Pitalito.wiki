@@ -1,5 +1,3 @@
-# [Sprint 0](https://github.com/caro0616/Deposito-Dental-Virtual-Pitalito/wiki/DEFINICION-DEL-PRODUCTO)
-
 # Sprint 1
 
 ## Sección 1.Descripción del Negocio
@@ -16,4 +14,4 @@
 ### Propuesta de Valor
 
 
-# Sprint 2 (vacío por ahora)
+

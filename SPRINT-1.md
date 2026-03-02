@@ -54,27 +54,27 @@ Existe una oportunidad clara en:
 - Mejorar trazabilidad y control  
 
 ## 2.2 Segmentación del Mercado
-### Clínicas Odontológicas Privadas
+Clínicas Odontológicas Privadas
 - Compras recurrentes
 - Volúmenes medios y altos
 - Necesidad de control de inventario
 - Buscan eficiencia y rapidez
 
-### Consultorios Independientes
+Consultorios Independientes
 - Compras frecuentes en menor volumen
 - Priorizan disponibilidad inmediata
 - Valoran atención personalizada
 
-### Estudiantes de Odontología
+Estudiantes de Odontología
 - Compras puntuales por semestre
 - Sensibles al precio
 - Prefieren procesos simples y rápidos
 
 ## 2.3 Clientes Objetivo
-### Cliente principal:
+Cliente principal:
 Clínicas y consultorios odontológicos de Pitalito y municipios cercanos.
 
-### Insights de comportamiento:
+Insights de comportamiento:
 
 - Prefieren procesos ágiles.
 - Valoran transparencia en precios y disponibilidad.
@@ -90,43 +90,43 @@ El comportamiento repetitivo de compra favorece funcionalidades como:
 
 # SECCION 3. PRODUCTO O SERVICIO
 ## 3.1 Descripción del Producto / Servicio
-## Descripción Técnica
+Descripción Técnica
 
 La solución es una **plataforma web B2B** con arquitectura escalable y modular.
 
-### Módulos principales:
+Módulos principales:
 
-### Autenticación y Gestión de Usuarios
+Autenticación y Gestión de Usuarios
 - Registro
 - Inicio de sesión
 - Perfil del cliente
 
-### Catálogo Digital
+Catálogo Digital
 - Visualización organizada de productos
 - Búsqueda avanzada
 - Filtros por categoría
 - Ficha técnica detallada
 
-### Carrito de Compras
+Carrito de Compras
 - Agregar y eliminar productos
 - Cálculo automático de totales
 
-### Checkout
+Checkout
 - Confirmación de pedido
 - Registro de compra
 - Generación de orden
 
-### Historial de Pedidos
+Historial de Pedidos
 - Consulta de compras anteriores
 - Seguimiento de estado
 
-### Panel Administrativo
+Panel Administrativo
 - Gestión de inventario
 - Control de productos
 - Dashboard de ventas
 - Análisis básico de desempeño comercial
 
-### Asistente Virtual (Proyección futura)
+Asistente Virtual (Proyección futura)
 - Soporte automatizado
 - Orientación en compras
 - Respuesta a preguntas frecuentes
@@ -134,19 +134,24 @@ La solución es una **plataforma web B2B** con arquitectura escalable y modular.
 ## 3.2 Propuesta de Valor
 La propuesta de valor se centra en cinco pilares fundamentales:
 
-### Compra Rápida y Autónoma
+Compra Rápida y Autónoma:
+
 El cliente puede realizar pedidos sin depender de atención manual.
 
-### Transparencia y Disponibilidad
+Transparencia y Disponibilidad:
+
 Visualización clara de precios, stock y características técnicas.
 
-### Optimización del Tiempo
+Optimización del Tiempo:
+
 Reducción significativa en tiempos de cotización y confirmación.
 
-### Control y Trazabilidad
+Control y Trazabilidad:
+
 Historial de pedidos y mejor gestión administrativa.
 
-### Innovación con Enfoque Local
+Innovación con Enfoque Local:
+
 Mantiene cercanía regional, pero con herramientas digitales modernas.
 
 

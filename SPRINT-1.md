@@ -149,4 +149,20 @@ Historial de pedidos y mejor gestión administrativa.
 Innovación con Enfoque Local:
 Mantiene cercanía regional, pero con herramientas digitales modernas.
 
+#Casos de Prueba
+## HU 8-10-24
+<html>
+<body>
+<!--StartFragment-->
+ID CP | HU | Nombre corto | Criterio de aceptación (resumen D/C/E) | Resultado (Aprobado/Falló) | Bug asociado
+-- | -- | -- | -- | -- | --
+CP-HU8-01 | HU8 | Actualizar cantidad de un producto en el carrito | Dado un producto en el carrito con cantidad inicial, cuando el usuario cambia la cantidad, entonces se actualiza el subtotal del ítem y el total del carrito sin errores. |   |  
+CP-HU8-02 | HU8 | No permitir cantidades inválidas (0 o negativas) | Dado un producto en el carrito, cuando el usuario intenta poner cantidad 0 o negativa, entonces el sistema no lo permite y mantiene una cantidad válida. |   |  
+CP-HU10-01 | HU10 | Checkout exitoso desde carrito con productos | Dado un carrito con productos válidos, cuando el usuario confirma el checkout, entonces se genera una orden con estado inicial, se vacía el carrito y se muestra confirmación. |   |  
+CP-HU10-02 | HU10 | Bloquear checkout con carrito vacío | Dado que el carrito está vacío, cuando el usuario intenta ir al checkout, entonces el sistema no permite completar la compra y muestra un mensaje de advertencia. |   |  
+CP-HU24-01 | HU24 | Cambiar estado de orden a “En proceso” | Dada una orden en estado “Pendiente”, cuando el administrador cambia el estado a “En proceso”, entonces el sistema actualiza el estado y lo refleja correctamente en la lista. |   |  
+CP-HU24-02 | HU24 | Registrar historial de cambios de estado | Dada una orden existente, cuando se cambia su estado, entonces el sistema registra el cambio en el historial de la orden con fecha, hora y nuevo estado. |   |  
 
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>

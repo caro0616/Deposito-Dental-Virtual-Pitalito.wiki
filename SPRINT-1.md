@@ -148,6 +148,3 @@ Historial de pedidos y mejor gestión administrativa.
 
 Innovación con Enfoque Local:
 Mantiene cercanía regional, pero con herramientas digitales modernas.
-
-#Casos de Prueba
-## HU 8-10-24

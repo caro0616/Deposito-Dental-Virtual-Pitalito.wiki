@@ -151,7 +151,7 @@ Mantiene cercanía regional, pero con herramientas digitales modernas.
 
 # Casos de Prueba por Historia de Usuario
 
-## HU1: Como cliente, quiero modificar cantidades rápidamente en el carrito para ajustar mi pedido
+## HU8: Como cliente, quiero modificar cantidades rápidamente en el carrito para ajustar mi pedido
 
 | Caso | Descripción | Precondición | Acción | Resultado esperado |
 |------|-------------|--------------|--------|-------------------|
@@ -162,7 +162,7 @@ Mantiene cercanía regional, pero con herramientas digitales modernas.
 
 ---
 
-## HU2: Como cliente, quiero finalizar la compra de forma simple y rápida
+## HU10: Como cliente, quiero finalizar la compra de forma simple y rápida
 
 | Caso | Descripción | Precondición | Acción | Resultado esperado |
 |------|-------------|--------------|--------|-------------------|
@@ -173,7 +173,7 @@ Mantiene cercanía regional, pero con herramientas digitales modernas.
 
 ---
 
-## HU3: Como administrador, quiero gestionar órdenes para controlar el flujo de pedidos
+## HU24: Como administrador, quiero gestionar órdenes para controlar el flujo de pedidos
 
 | Caso | Descripción | Precondición | Acción | Resultado esperado |
 |------|-------------|--------------|--------|-------------------|

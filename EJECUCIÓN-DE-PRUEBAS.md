@@ -1,12 +1,10 @@
-# 🧪 4. Ejecución de Pruebas
-
-## 🎯 Objetivo
+##  Objetivo
 
 Validar el correcto funcionamiento de los módulos principales del sistema **Depósito Dental Virtual Pitalito**, asegurando que las historias de usuario implementadas cumplen con los criterios de aceptación definidos.
 
 ---
 
-## 🔍 Alcance de Pruebas
+##  Alcance de Pruebas
 
 Se realizaron pruebas manuales sobre las siguientes historias de usuario:
 
@@ -19,7 +17,7 @@ Se realizaron pruebas manuales sobre las siguientes historias de usuario:
 
 ---
 
-## ⚙️ Metodología
+## Metodología
 
 Las pruebas fueron ejecutadas manualmente simulando escenarios reales de uso por parte de:
 
@@ -32,7 +30,7 @@ Cada caso fue validado comparando el resultado esperado con el comportamiento re
 
 ---
 
-## 📊 Resultados de Ejecución
+## Resultados de Ejecución
 
 | Historia de Usuario | Resultado | Observaciones |
 |--------------------|----------|--------------|
@@ -45,7 +43,7 @@ Cada caso fue validado comparando el resultado esperado con el comportamiento re
 
 ---
 
-## 🧾 Detalle de Ejecución de Casos
+## Detalle de Ejecución de Casos
 
 ### HU02 - Navegación por categorías
 - Se validó la visualización de categorías
@@ -101,7 +99,7 @@ Cada caso fue validado comparando el resultado esperado con el comportamiento re
 
 ---
 
-## 📸 Evidencias
+## Evidencias
 
 A continuación se anexan evidencias de la ejecución de pruebas:
 
@@ -111,11 +109,11 @@ A continuación se anexan evidencias de la ejecución de pruebas:
 - Captura del panel administrativo  
 - Captura de gestión de órdenes  
 
-> 📌 Nota: Las evidencias visuales (capturas o videos) deben ser cargadas en esta sección para respaldar la ejecución de pruebas.
+>  Nota: Las evidencias visuales (capturas o videos) deben ser cargadas en esta sección para respaldar la ejecución de pruebas.
 
 ---
 
-## 📌 Hallazgos
+##  Hallazgos
 
 Durante la ejecución de pruebas se identificaron los siguientes puntos:
 
@@ -127,7 +125,7 @@ Estos hallazgos fueron registrados en el backlog como bugs y mejoras.
 
 ---
 
-## ✅ Conclusiones
+##  Conclusiones
 
 Las pruebas realizadas permitieron validar el funcionamiento general del sistema en sus módulos principales.
 

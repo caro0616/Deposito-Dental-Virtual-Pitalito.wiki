@@ -109,7 +109,6 @@ A continuación se anexan evidencias de la ejecución de pruebas:
 - Captura del panel administrativo  
 - Captura de gestión de órdenes  
 
->  Nota: Las evidencias visuales (capturas o videos) deben ser cargadas en esta sección para respaldar la ejecución de pruebas.
 
 ---
 

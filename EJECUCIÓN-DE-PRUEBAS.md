@@ -103,12 +103,21 @@ Cada caso fue validado comparando el resultado esperado con el comportamiento re
 
 A continuación se anexan evidencias de la ejecución de pruebas:
 
-- Captura del catálogo de productos  
-- Captura del carrito de compras  
-- Captura del proceso de checkout  
-- Captura del panel administrativo  
-- Captura de gestión de órdenes  
+- Captura del catálogo de productos 
+<img width="1897" height="467" alt="Captura de pantalla 2026-04-07 111401" src="https://github.com/user-attachments/assets/7b7f9714-f794-4c00-b215-fdebe12ec2dc" />
 
+- Captura del carrito de compras 
+<img width="1919" height="315" alt="Captura de pantalla 2026-04-07 111416" src="https://github.com/user-attachments/assets/3692734c-e0aa-499f-921e-b0395432f1e3" />
+
+- Captura del proceso de checkout 
+<img width="1919" height="280" alt="Captura de pantalla 2026-04-07 111428" src="https://github.com/user-attachments/assets/7d00dc7f-2e77-467b-8606-63c315211df8" />
+
+- Captura del panel administrativo  
+<img width="1916" height="321" alt="Captura de pantalla 2026-04-07 111438" src="https://github.com/user-attachments/assets/85b18433-4b0f-4c78-b07f-156802e3d758" />
+<img width="1902" height="758" alt="Captura de pantalla 2026-04-07 111446" src="https://github.com/user-attachments/assets/f01099ea-3470-43ca-a46f-9e3a5daf4581" />
+
+- Captura de gestión de órdenes  
+<img width="1917" height="377" alt="Captura de pantalla 2026-04-07 111453" src="https://github.com/user-attachments/assets/ca84a25e-82a9-4ca7-8056-99eaab800b91" />
 
 ---
 

@@ -14,3 +14,26 @@
 | **TOTAL**                      |              |               |          | **$8.900.000** |
 
 ### Presupuesto de la Operación
+#### Costos Fijos
+
+| Rubro                           | Valor mensual |
+|---------------------------------|--------------|
+| Hosting y servidor              | $40.000      |
+| Dominio web                     | $10.000      |
+| Mantenimiento de la plataforma  | $200.000     |
+| Servicios (internet, energía)   | $100.000     |
+| Licencias de software           | $50.000      |
+| Publicidad básica digital       | $100.000     |
+| **Total**                       | **$500.000** |
+
+#### Costos Variables
+
+| Rubro                              | Valor por unidad o cliente |
+|------------------------------------|----------------------------|
+| Comisión por transacción           | $1.000                     |
+| Costos de envío (promedio)         | $8.000                     |
+| Empaque de productos               | $2.000                     |
+| Pasarela de pago (comisión)        | $1.500                     |
+| Soporte por cliente                | $1.000                     |
+
+**Nota:** Los valores son estimaciones basadas en costos promedio del mercado colombiano para una plataforma digital en etapa MVP.

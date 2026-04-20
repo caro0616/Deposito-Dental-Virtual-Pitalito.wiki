@@ -1,7 +1,7 @@
 # Segunda versión del Caso de Negocio
 
-## Finanzas
-### Presupuesto Pre-Operación
+## 4. Finanzas
+### 4.1 Presupuesto Pre-Operación
 
 | RUBROS                         | UNIDAD        | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
 |--------------------------------|--------------|---------------|----------|----------|
@@ -13,8 +13,8 @@
 | PUBLICIDAD                     | Campaña      | $250.000      | 1        | $250.000 |
 | **TOTAL**                      |              |               |          | **$8.900.000** |
 
-### Presupuesto de la Operación
-#### Costos Fijos
+### 4.2 Presupuesto de la Operación
+#### 4.2.1 Costos Fijos
 
 | Rubro                           | Valor mensual |
 |---------------------------------|--------------|
@@ -26,7 +26,7 @@
 | Publicidad básica digital       | $100.000     |
 | **Total**                       | **$500.000** |
 
-#### Costos Variables
+#### 4.2.2 Costos Variables
 
 | Rubro                              | Valor por unidad o cliente |
 |------------------------------------|----------------------------|
@@ -38,8 +38,8 @@
 
 **Nota:** Los valores son estimaciones basadas en costos promedio del mercado colombiano para una plataforma digital en etapa MVP.
 
-## Riesgos
-### Inventario de Riesgos
+## 5. Riesgos
+### 5.1 Inventario de Riesgos
 
 | Código | Riesgo                         | Descripción |
 |--------|--------------------------------|------------|
@@ -54,7 +54,7 @@
 | R9     | Fallas en el despliegue        | Errores al subir nuevas versiones que afecten el funcionamiento del sistema |
 | R10    | Problemas de conectividad      | Usuarios con mala conexión que no puedan usar correctamente la plataforma |
 
-### Matriz de Probabilidad e Impacto
+### 5.2 Matriz de Probabilidad e Impacto
 
 | PROBABILIDAD \ IMPACTO | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -64,7 +64,7 @@
 | **Poco Probable** | <kbd>🟢 Mín</kbd> | <kbd>🟢 Bajo</kbd> | <kbd>🟢 Bajo</kbd> **R9** | <kbd>🟡 Mod</kbd> **R1** | <kbd>🟠 Alto</kbd> |
 | **Raro** | <kbd>🟢 Mín</kbd> | <kbd>🟢 Mín</kbd> | <kbd>🟢 Bajo</kbd> | <kbd>🟡 Mod</kbd> | <kbd>🟠 Alto</kbd> |
 
-### Matriz RACI
+### 5.3 Matriz RACI
 
 | Actividad de gestión de riesgos     | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder | Equipo de Desarrollo |
 |------------------------------------|:------------------:|:-----------------:|:--------------:|:-----------:|:--------------------:|
@@ -76,9 +76,7 @@
 | **6. Monitorear riesgos**           | A                  | R                 | C              | I           | C                    |
 | **7. Comunicar riesgos**            | A                  | R                 | C              | I           | I                    |
 
-### Estrategias de Mitigación
-
-### Estrategias de Mitigación
+### 5.4 Estrategias de Mitigación
 
 Después de identificar y analizar los riesgos del proyecto, se establecen las siguientes estrategias de mitigación:
 

@@ -92,3 +92,14 @@ Después de identificar y analizar los riesgos del proyecto, se establecen las s
 | R8     | Errores en el carrito          | Validar cálculos en frontend y backend; realizar pruebas funcionales constantes. |
 | R9     | Fallas en el despliegue        | Implementar entornos de prueba (staging) antes de pasar a producción. |
 | R10    | Problemas de conectividad      | Optimizar la aplicación para bajo consumo de datos y manejar errores de red. |
+
+## 6. Desarrollo de código
+
+El Sprint 2 se enfocó en la implementación de funcionalidades clave relacionadas con el flujo de pedidos y compra dentro del sistema “Depósito Dental Virtual Pitalito”, consolidando un MVP funcional.
+
+---
+
+| Desarrollo Sprint | |
+| :--- | :--- |
+| **Cumplimiento funcional** | • Las historias de usuario planificadas para el Sprint 2 fueron implementadas en el MVP, incluyendo funcionalidades como historial de pedidos, estado del pedido, confirmación de compra y selección de método de pago.<br>• El sistema permite al usuario completar el flujo básico de compra de manera funcional.<br>• Se validó el correcto funcionamiento mediante pruebas manuales, evidenciando el cumplimiento de los criterios de aceptación en la mayoría de los casos.<br>• Algunas funcionalidades presentan oportunidades de mejora, las cuales fueron registradas en el backlog como bugs y mejoras. |
+| **Gestión técnica del desarrollo** | • Se utilizó Git como sistema de control de versiones, permitiendo la colaboración entre los integrantes del equipo.<br>• Se gestionaron ramas para el desarrollo de funcionalidades y se realizaron integraciones progresivas al repositorio principal.<br>• El repositorio contiene el código fuente del MVP, organizado por módulos (frontend y backend).<br>• Se realizaron commits frecuentes que evidencian el avance del desarrollo durante el sprint.<br>• Se utilizaron buenas prácticas básicas como control de versiones, organización del código y seguimiento de tareas mediante GitHub Projects. |

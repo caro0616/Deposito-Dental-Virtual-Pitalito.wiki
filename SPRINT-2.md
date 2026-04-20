@@ -1,4 +1,4 @@
-# Segunda versión del Caso de Negocio
+# SEGUNDA VERSION DEL CASO DE NEGOCIO
 
 ## 4. Finanzas
 ### 4.1 Presupuesto Pre-Operación

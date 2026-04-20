@@ -12,3 +12,5 @@
 | REGISTRO DE PROPIEDAD INTELECTUAL | Proceso   | $300.000      | 1        | $300.000 |
 | PUBLICIDAD                     | Campaña      | $250.000      | 1        | $250.000 |
 | **TOTAL**                      |              |               |          | **$8.900.000** |
+
+### Presupuesto de la Operación

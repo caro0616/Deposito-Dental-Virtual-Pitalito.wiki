@@ -41,10 +41,6 @@
 ## Riesgos
 ### Inventario de Riesgos
 
-## 5. Riesgos
-
-### Inventario de Riesgos
-
 | Código | Riesgo                         | Descripción |
 |--------|--------------------------------|------------|
 | R1     | Falla del servidor             | Interrupción del servicio por caída del hosting o fallas eléctricas que afecten la disponibilidad de la plataforma |

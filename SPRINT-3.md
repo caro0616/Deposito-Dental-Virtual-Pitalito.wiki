@@ -30,44 +30,54 @@ Se cumple el MVP definido para Sprint 3, incluyendo flujo completo de compra y c
 
 ## 2. Seccion 6. Viabilidad del Proyecto
 
-### 2.1 Analisis de viabilidad tecnica
-El proyecto es tecnicamente viable por las siguientes razones:
+### 2.1 Matriz de Viabilidad del Proyecto
 
-- Arquitectura desacoplada de tres capas:
-  - Frontend: Angular 17.
-  - Backend: NestJS (Node.js + TypeScript).
-  - Datos: MongoDB Atlas.
-- Tecnologias maduras, con amplia comunidad y soporte.
-- Despliegue validado en nube publica (GCP Compute Engine) usando Nginx y PM2.
-- Capacidad del equipo para resolver incidentes tecnicos reales (variables de entorno, conectividad a Atlas, persistencia de procesos, cache).
+| Dimension | Analisis | Evidencia del proyecto | Estado |
+|---|---|---|---|
+| Viabilidad tecnica | Arquitectura moderna y desacoplada de 3 capas: Angular 17, NestJS y MongoDB Atlas. Tecnologias maduras, mantenibles y con soporte amplio. | MVP implementado y desplegado en GCP con Nginx y PM2. Flujos funcionales validados: catalogo, autenticacion, carrito, checkout, ordenes y panel admin. | Cumple |
+| Viabilidad operativa | El sistema reduce carga manual del negocio y habilita operacion digital basica sin ampliar estructura de personal. | Gestion de stock y estados desde panel admin, atencion de pedidos centralizada, notificaciones y trazabilidad operativa. | Cumple |
+| Viabilidad economica | Costo inicial bajo, con infraestructura en planes gratuitos y escalamiento progresivo por demanda. | Compute Engine e2-micro (free tier), MongoDB Atlas M0, costos incrementales identificados para dominio, HTTPS y evolucion de pagos. | Cumple |
+| Sostenibilidad tecnica | El equipo resolvio incidentes reales de despliegue y dejo trazabilidad de solucion. | Ajustes de entorno, conectividad a Atlas, persistencia con PM2 y control de configuracion documentados. | Cumple |
 
-### 2.2 Viabilidad operativa
-La operacion inicial es viable con recursos actuales del negocio:
+### 2.2 Analisis Tecnico Detallado
 
-- El sistema reduce tareas manuales de toma de pedidos y consulta de inventario.
-- El panel admin permite actualizar stock y estados de orden sin intervencion tecnica compleja.
-- El modelo operativo requiere:
-  - responsable de catalogo/inventario,
-  - proceso logistico de despacho,
-  - soporte tecnico basico por demanda.
+| Item tecnico | Situacion actual Sprint 3 | Impacto |
+|---|---|---|
+| Frontend | Angular 17 con arquitectura modular por componentes, servicios e interceptores | Facil mantenimiento y evolucion de funcionalidades |
+| Backend | NestJS modular por dominios (auth, catalog, orders, notifications) | Separacion de responsabilidades y escalabilidad |
+| Base de datos | MongoDB Atlas | Flexibilidad de modelo y bajo costo de entrada |
+| Despliegue | GCP + Nginx + PM2 | Disponibilidad publica y operacion continua |
+| Calidad tecnica | Lint, build y pruebas automatizadas ejecutadas en CI | Reduccion de regresiones y mayor estabilidad |
 
-Limitaciones conocidas (no bloqueantes):
-- faltante de pasarela de pagos integrada,
-- faltante de HTTPS y dominio propio,
-- posible necesidad de escalar infraestructura si aumenta la demanda.
+### 2.3 Analisis Operativo Detallado
 
-### 2.3 Analisis costo-beneficio
-- Costos iniciales bajos (free tier en infraestructura y base de datos).
-- Beneficios esperados:
-  - mayor cobertura geografica,
-  - mejor eficiencia operativa,
-  - trazabilidad de ordenes,
-  - diferenciacion competitiva frente a canal exclusivamente presencial/WhatsApp.
+| Proceso operativo | Estado previo | Estado con la solucion | Resultado esperado |
+|---|---|---|---|
+| Consulta de inventario | Manual y dependiente de atencion directa | Catalogo digital con stock visible y actualizable | Menor tiempo de respuesta |
+| Toma de pedidos | Conversacional y no estandarizada | Flujo de carrito + checkout + orden | Mayor trazabilidad |
+| Seguimiento de pedidos | Control disperso | Ordenes con estados administrables | Mejor control logistico |
+| Comunicacion de novedades | No centralizada | Modulo de noticias/notificaciones | Mayor contacto con clientes |
 
-### 2.4 Conclusion del Caso de Negocio
-El proyecto es viable tecnica, operativa y economicamente para una salida inicial. Se recomienda avanzar con lanzamiento controlado y ejecutar pendientes de seguridad/pagos como parte de la siguiente iteracion.
+### 2.4 Analisis Costo-Beneficio
 
-> Fuente base: `Seccion-6-Viabilidad.md`
+| Componente | Costo estimado inicial | Beneficio principal |
+|---|---|---|
+| Infraestructura cloud | Bajo / optimizado con free tier | Publicacion real de la aplicacion |
+| Base de datos | Bajo / plan gratuito inicial | Persistencia de usuarios, catalogo y ordenes |
+| Operacion digital | Baja inversion incremental | Ahorro de tiempo operativo y mayor alcance |
+| Evolucion a produccion plena | Costo gradual (dominio, HTTPS, pasarela) | Mayor confianza, conversion y escalabilidad |
+
+### 2.5 Riesgos de Viabilidad y Mitigacion
+
+| Riesgo identificado | Nivel | Mitigacion definida |
+|---|---|---|
+| Falta de pasarela de pagos en linea | Medio | Integracion en siguiente iteracion con proveedor local |
+| Sin HTTPS en fase actual | Medio | Implementar certificado TLS con Let's Encrypt + dominio |
+| Crecimiento de trafico sobre free tier | Bajo-Medio | Plan de escalamiento vertical/horizontal en GCP |
+| Dependencia de operacion manual en despliegue | Bajo | Evolucion a pipeline CI/CD |
+
+### 2.6 Conclusion del Caso de Negocio
+Con base en el analisis tecnico, operativo y economico, el proyecto es viable para lanzamiento controlado. La solucion implementada cumple objetivos del Sprint 3 y presenta una ruta de madurez clara para fase comercial completa.
 
 ---
 
@@ -176,8 +186,6 @@ La usabilidad es suficiente para salida controlada. No se identifican bloqueos f
 2. Asociar dominio propio.
 3. Automatizar despliegue (CI/CD).
 
-> Fuente base: `EVALUACION-DESPLIEGUE.md`
-
 ---
 
 ## 6. Desarrollo de Codigo - Sprint 3
@@ -210,8 +218,6 @@ Se documentaron casos por HU para:
 - modificacion de cantidades en carrito,
 - checkout simplificado,
 - gestion de ordenes por administrador.
-
-> Fuente base: `docs/CASOS_PRUEBA.md`
 
 ---
 
